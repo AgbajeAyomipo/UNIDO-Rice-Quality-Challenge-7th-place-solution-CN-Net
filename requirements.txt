@@ -1,0 +1,13 @@
+tqdm
+numpy
+pandas
+lightning
+torch
+torchvision
+torchmetrics
+wandb
+scikit-learn
+timm
+seaborn
+matplotlib
+pillow
