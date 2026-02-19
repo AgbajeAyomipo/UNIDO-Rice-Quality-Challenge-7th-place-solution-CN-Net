@@ -1,5 +1,5 @@
 # UNIDO AfricaRice Quality Assessment Challenge – 7th Place Solution
-### [https://zindi.africa/competitions/unido-africarice-quality-assessment-challenge](Competition Link)
+### https://zindi.africa/competitions/unido-africarice-quality-assessment-challenge
 
 **Author:** Agbaje Ayomipo  
 **Team:** CN-Net (CrossEntropy and Nyatuka)  
